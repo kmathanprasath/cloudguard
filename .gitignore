@@ -1,0 +1,37 @@
+# Data files (too large for GitHub)
+*.csv
+*.tar
+*.gz
+*.npy
+*.pkl
+*.keras
+*.h5
+auth_sample.txt
+auth.txt
+flaws_cloudtrail_logs/
+cloudtrail_parsed.csv
+k8s_parsed.csv
+linux_auth_parsed.csv
+fused_features.csv
+
+# Kaggle credentials
+.kaggle/
+kaggle.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Patch script (dev utility)
+patch_creds.py
+
+# OS
+.DS_Store
+Thumbs.db
