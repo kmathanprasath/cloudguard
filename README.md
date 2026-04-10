@@ -162,6 +162,7 @@ No credentials are hardcoded in this notebook. All secrets are loaded at runtime
 
 ---
 
+<<<<<<< HEAD
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
@@ -172,6 +173,8 @@ You are free to use, modify, and distribute this project, but you must include t
 
 ---
 
+=======
+>>>>>>> a5e2fe2c5b8a75770b5a082b22b8bc8460f544c2
 ## Tech Stack
 
 - Python 3.12
